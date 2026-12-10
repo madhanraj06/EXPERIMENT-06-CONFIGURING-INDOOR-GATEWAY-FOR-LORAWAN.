@@ -1,5 +1,7 @@
 # EXPERIMENT-06-CONFIGURING-INDOOR-GATEWAY-FOR-LORAWAN
-
+## Reg no: 212223220052
+## Name: Madhanraj P
+## Department: IT
 ## Aim: 
 
 
